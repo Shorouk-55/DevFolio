@@ -1,0 +1,228 @@
+/**  Start general  */
+:root{
+    --bg-gray:#F5F5F5;
+    --main-color:#3393FF;
+    --second-color:#CDE1F8;
+}
+.second-color{
+    color: var(--second-color);
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.box-shadow-full{
+    padding: 3rem 1.25rem;
+    position: relative;
+    background-color: #fff;
+    margin-bottom: 3rem;
+    z-index: 2;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+/**  End general  */
+/**  Start Navbar  */
+.my-nav{
+    background-color: rgba(0, 0, 0, 0.61);
+}
+.dropdown-submenu {
+    position: relative;
+}
+.dropdown-submenu > .dropdown-menu {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+    display: none;
+}
+.dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+}
+/**  End Navbar  */
+/**  Start Header  */
+.hero{
+    background-image: url(../imges/demo01.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+.layer{
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+#typed-text {
+    display: inline-block;
+    min-height: 2.5rem; 
+}
+/**  End Header  */
+/**  Start About  */
+.progress-bar.width-1{
+    width: 85%;
+}
+.progress-bar.width-2{
+    width: 90%;
+}
+.about .content  .title::after {
+    content: '';
+    bottom: 15px;
+    left: 0;
+    background-color: var(--main-color);
+    width: 100px;
+    height: 3px;
+    position: absolute;
+}
+/**  End About  */
+/**  Start Services  */
+.main-title::after{
+    content: '';
+    bottom: -20px;
+    left: 48%;
+    background-color: var(--main-color);
+    width: 50px;
+    height: 6px;
+    position: absolute;
+}
+.card .icon-span{
+    width: 100px;
+    height: 100px;
+    box-shadow: 0 0 0 10px var(--main-color);
+    transition: background-color 0.5s ,color 0.5s;
+}
+.card:hover .icon-span{
+    box-shadow: 0 0 0 10px var(--second-color);
+    background-color: var(--main-color);
+    color: #fff;
+}
+    /**  End Services  */
+/**  Start Timeline  */
+.counter-box .icon-span {
+    width: 70px;
+    height: 70px;
+    box-shadow: 0 0 0 12px var(--second-color);
+}
+.timeline{
+    background-image: url(../imges/demo14.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+}
+.timeline .layer{
+    top: 0;
+    left: 0;
+    background-color: #0077ffae;
+}
+/**  End Timeline  */
+/**  Start Protfolio  */
+.work-box img{
+    transition: transform 0.5s ease-out;
+}
+.work-box:hover img{
+    transform: scale(1.2);
+}
+/**  End Protfolio  */
+/**  Start carousel  */
+.testimonial{
+    background-image: url(../imges/demo10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.testimonial .layer{
+    top: 0;
+    left: 0;
+    background-color: #0077ffae;
+}
+.testimonial .carousel .content .img{
+    width: 150px;
+    height: 150px;
+}
+.testimonial .carousel .content .img-2{
+    width: 102px;
+    height: 150px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%; 
+    background-color: #7BACEA; 
+    border: none;
+    margin: 0 6px;
+    opacity: 1;
+    transition: background-color 0.3s ease;
+}
+.carousel-indicators .active {
+    background-color:#fff; 
+    width: 15px;
+    height: 15px;
+}
+/**  End carousel  */
+/**  Start blog  */
+.blog .card-footer .info img{
+    width: 30px;
+    height: 30px;
+}
+/**  End blog  */
+/**  Start contact  */
+.contact{
+    background-image: url(../imges/demo10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact .layer{
+    top: 0;
+    left: 0;
+    background-color: #0077ffae;
+}
+.contact form textarea{
+    min-height: 9.375rem;
+    max-height: 18.75rem;
+}
+.custom-input {
+    border: 1px solid #a8a8a8bb;
+    transition: 0.3s;
+}
+
+.custom-input:focus {
+    border: 1px solid #3393FF;
+    box-shadow: 0 0 0 4px #7babeac3;
+    outline: none;
+}
+.contact .title h5::after{
+    content: '';
+    bottom: -10px;
+    left: 0;
+    background-color: var(--main-color);
+    width: 100px;
+    height: 3px;
+    position: absolute;
+
+}
+.contact button{
+    background-color: var(--main-color);
+}
+.contact button:hover {
+    box-shadow: 0 0 0 4px #7babeac3;
+}
+.contact .icon-span {
+    width: 45px;
+    height: 45px;
+    box-shadow: 0 0 0 3px var(--main-color);
+}
+.social-icons .icon-span{
+    transition: box-shadow 0.5s , background-color 0.5s, color 0.5s;
+}
+.social-icons li:hover .icon-span{
+    box-shadow: 0 0 0 5px var(--second-color);
+    background-color: var(--main-color);
+    color: #fff;
+}
+/**  End contact  */
+footer{
+    background-color: #0062D3;
+}
